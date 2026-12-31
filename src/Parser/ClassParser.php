@@ -24,6 +24,9 @@ use Symfony\Component\TypeInfo\TypeIdentifier;
  */
 final class ClassParser implements ClassParserInterface
 {
+    /**
+     * @var \ReflectionClass<object>
+     */
     private readonly \ReflectionClass $class;
 
     /**
@@ -34,7 +37,7 @@ final class ClassParser implements ClassParserInterface
     private readonly PropertyTypeExtractorInterface $propertyInfo;
 
     /**
-     * @param \ReflectionClass|class-string $class
+     * @param \ReflectionClass<object>|class-string $class
      */
     public function __construct(\ReflectionClass|string $class)
     {
@@ -152,6 +155,9 @@ final class ClassParser implements ClassParserInterface
         return $this->createType($type);
     }
 
+    /**
+     * @param TypeInfoType<mixed> $type
+     */
     private function createType(TypeInfoType $type): Type
     {
         $simpleTypes = [];
@@ -172,6 +178,9 @@ final class ClassParser implements ClassParserInterface
         return new Type(types: $simpleTypes);
     }
 
+    /**
+     * @param TypeInfoType<mixed> $type
+     */
     private function createSimpleType(TypeInfoType $type): ?SimpleType
     {
         $typeName = '';

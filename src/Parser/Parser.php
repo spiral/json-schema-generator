@@ -10,7 +10,7 @@ namespace Spiral\JsonSchemaGenerator\Parser;
 final class Parser implements ParserInterface
 {
     /**
-     * @param class-string|\ReflectionClass $class
+     * @param class-string|\ReflectionClass<object> $class
      */
     #[\Override]
     public function parse(\ReflectionClass|string $class): ClassParserInterface
