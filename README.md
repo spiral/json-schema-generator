@@ -11,7 +11,7 @@
 [![Psalm Level](https://shepherd.dev/github/spiral/json-schema-generator/level.svg)](https://shepherd.dev/github/spiral/json-schema-generator)
 [![Type Coverage](https://shepherd.dev/github/spiral/json-schema-generator/coverage.svg)](https://shepherd.dev/github/spiral/json-schema-generator)
 [![Mutation testing badge](https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2Fspiral%2Fjson-schema-generator%2F2.x)](https://dashboard.stryker-mutator.io/reports/github.com/spiral/json-schema-generator/2.x)
-[![Codecov](https://codecov.io/gh/spiral/json-schema-generator/branch/2.x/graph/badge.svg)](https://codecov.io/gh/spiral/json-schema-generator)
+[![Codecov](https://codecov.io/gh/spiral/json-schema-generator/branch/2.x/graph/badge.svg)](https://app.codecov.io/gh/spiral/json-schema-generator/tree/2.x)
 
 </div>
 
