@@ -134,7 +134,7 @@ final readonly class Property implements \JsonSerializable
                             ];
                         }
                     }
-                } elseif ($collectionTypeCount === 1) {
+                } else {
                     $collectionType = $propertyType->collectionTypes[0];
                     if ($collectionType->type instanceof Type) {
                         $property['items'] = ['type' => $collectionType->type->value];

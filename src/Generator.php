@@ -33,7 +33,7 @@ final class Generator implements GeneratorInterface
     }
 
     /**
-     * @param class-string|\ReflectionClass $class
+     * @param class-string|\ReflectionClass<object> $class
      */
     #[\Override]
     public function generate(string|\ReflectionClass $class): Schema
@@ -51,9 +51,6 @@ final class Generator implements GeneratorInterface
         // Generating properties
         foreach ($class->getProperties() as $property) {
             $psc = $this->generateProperty($property);
-            if ($psc === null) {
-                continue;
-            }
 
             // does it refer to any other classes
             $dependencies = [...$dependencies, ...$psc->getDependencies()];
@@ -70,9 +67,6 @@ final class Generator implements GeneratorInterface
             foreach ($dependencies as $dependency) {
                 $dependency = $this->parser->parse($dependency);
                 $definition = $this->generateDefinition($dependency, $rollingDependencies);
-                if ($definition === null) {
-                    continue;
-                }
 
                 $schema->addDefinition($dependency->getShortName(), $definition);
             }
@@ -96,15 +90,12 @@ final class Generator implements GeneratorInterface
      * @param array<class-string> $dependencies Collects the classes the definition refers to.
      * @param-out array<class-string> $dependencies
      */
-    protected function generateDefinition(ClassParserInterface $class, array &$dependencies = []): ?Definition
+    protected function generateDefinition(ClassParserInterface $class, array &$dependencies = []): Definition
     {
         $properties = [];
         // class properties
         foreach ($class->getProperties() as $property) {
             $psc = $this->generateProperty($property);
-            if ($psc === null) {
-                continue;
-            }
 
             $dependencies = [...$dependencies, ...$psc->getDependencies()];
             $properties[$property->getName()] = $psc;
@@ -113,7 +104,7 @@ final class Generator implements GeneratorInterface
         return new Definition(type: $class->getName(), title: $class->getShortName(), properties: $properties);
     }
 
-    protected function generateProperty(PropertyInterface $property): ?Property
+    protected function generateProperty(PropertyInterface $property): Property
     {
         // Looking for Field attribute
         $title = '';
@@ -165,7 +156,7 @@ final class Generator implements GeneratorInterface
                     type: $collectionSimpleType->getName(),
                     enum: $collectionSimpleType->getEnumValues(),
                 ),
-                $simpleType->getCollectionType()?->types ?? [],
+                $simpleType->getCollectionType()->types ?? [],
             ) : null,
         ), $type->types);
     }
