@@ -1,25 +1,45 @@
 {
     "name": "spiral/json-schema-generator",
     "description": "Provides the ability to generate JSON schemas from Data Transfer Object (DTO) classes",
-    "keywords": [],
-    "homepage": "https://github.com/spiral/json-schema-generator",
+    "keywords": [
+        "spiral",
+        "json-schema",
+        "json-schema-generator",
+        "dto",
+        "llm",
+        "structured-output",
+        "function-calling",
+        "tool-calling"
+    ],
+    "homepage": "https://spiral.dev",
     "license": "MIT",
     "authors": [
         {
-            "name": "Anton Titov (wolfy-j)",
-            "email": "wolfy-j@spiralscout.com"
+            "name": "Anton Titov",
+            "homepage": "https://github.com/wolfy-j"
         },
         {
-            "name": "Pavel Buchnev (butschster)",
-            "email": "pavel.buchnev@spiralscout.com"
+            "name": "Pavel Buchnev",
+            "homepage": "https://github.com/butschster"
         },
         {
-            "name": "Aleksei Gagarin (roxblnfk)",
-            "email": "alexey.gagarin@spiralscout.com"
+            "name": "Aleksei Gagarin",
+            "homepage": "https://github.com/roxblnfk"
         },
         {
-            "name": "Maksim Smakouz (msmakouz)",
-            "email": "maksim.smakouz@spiralscout.com"
+            "name": "Maksim Smakouz",
+            "homepage": "https://github.com/msmakouz"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/spiral/json-schema-generator/issues",
+        "source": "https://github.com/spiral/json-schema-generator",
+        "chat": "https://discord.gg/spiralphp"
+    },
+    "funding": [
+        {
+            "type": "github",
+            "url": "https://github.com/sponsors/spiral"
         }
     ],
     "require": {
