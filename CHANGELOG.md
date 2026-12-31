@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [2.1.3](https://github.com/spiral/json-schema-generator/compare/v2.1.2...v2.1.3) (2026-12-31)
+
+
+### Documentation
+
+* link the Codecov badge to the 2.x branch ([#63](https://github.com/spiral/json-schema-generator/issues/63)) ([a59e75b](https://github.com/spiral/json-schema-generator/commit/a59e75bd079ec036002f96c1799abc85b87c74ea))
+
+
+### Code Refactoring
+
+* pass Psalm 7.60 at level 1 ([#59](https://github.com/spiral/json-schema-generator/issues/59)) ([5df774d](https://github.com/spiral/json-schema-generator/commit/5df774d4bf003d15b240473c5e44e0af8720851d))
+
+
+### Continuous Integration
+
+* mutate only changed lines in pull requests ([#58](https://github.com/spiral/json-schema-generator/issues/58)) ([2fa30cc](https://github.com/spiral/json-schema-generator/commit/2fa30cc6aa1f0631c2298ba04d2e7938bbf71197))
+
 ## [2.1.2](https://github.com/spiral/json-schema-generator/compare/v2.1.1...v2.1.2) (2026-11-16)
 
 
